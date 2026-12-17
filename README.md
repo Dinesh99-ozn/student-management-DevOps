@@ -80,3 +80,10 @@ cd services/academic-service && npm install && npm test
 - **Jenkins**: point a pipeline job at this repo; stages = install → test → docker build → push to ECR.
 - **Elastic Beanstalk**: use the multi-container Docker platform with a `Dockerrun.aws.json` (or migrate `docker-compose.yml` into EB's multi-container format) referencing the four built images; point `DB_HOST` env vars at an RDS PostgreSQL instance instead of the local `postgres` container.
 - **Environment variables**: every service already reads all config from `.env` — in AWS, set the same variables via Elastic Beanstalk's environment configuration instead of `.env` files.
+
+## Screenshots
+
+> 📸 Screenshots coming soon.
+
+<!-- Add screenshots here, for example: ![Dashboard](docs/screenshots/dashboard.png) -->
+
